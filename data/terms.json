@@ -1,0 +1,17 @@
+[
+  {"source": "Switch", "strategy": "keep", "keep": "Switch", "wrong": ["切换器", "交换器", "开关", "按钮", "交换机", "转换开关", "电闸", "转换机"], "note": "任天堂游戏机，勿译成开关/切换器/交换器"},
+  {"source": "Switch Pro", "strategy": "keep", "keep": "Switch Pro", "wrong": ["专业切换器", "专业开关"], "note": "手柄型号"},
+  {"source": "PlayStation", "strategy": "keep", "keep": "PlayStation", "wrong": ["游戏站", "播放站"], "note": "索尼游戏机"},
+  {"source": "Xbox", "strategy": "keep", "keep": "Xbox", "wrong": ["叉盒"], "note": "微软游戏机"},
+  {"source": "Nintendo", "strategy": "zh", "zh": "任天堂", "wrong": ["任天堂"], "note": "公司名固定中文"},
+  {"source": "Steam", "strategy": "keep", "keep": "Steam", "wrong": ["蒸汽", "蒸汽平台"], "note": "游戏平台，勿译成蒸汽"},
+  {"source": "Python", "strategy": "keep", "keep": "Python", "wrong": ["蟒蛇", "巨蟒", " python"], "note": "编程语言，勿译成蟒蛇"},
+  {"source": "Java", "strategy": "keep", "keep": "Java", "wrong": ["爪哇", "咖啡"], "note": "编程语言"},
+  {"source": "GitHub", "strategy": "keep", "keep": "GitHub", "wrong": ["吉特哈布"], "note": "代码平台"},
+  {"source": "Windows", "strategy": "keep", "keep": "Windows", "wrong": ["窗户", "窗口系统"], "note": "操作系统"},
+  {"source": "iPhone", "strategy": "keep", "keep": "iPhone", "wrong": ["苹果手机", "爱疯"], "note": "苹果手机"},
+  {"source": "Minecraft", "strategy": "zh", "zh": "我的世界", "wrong": ["Minecraft", "地雷手工艺", "我的手艺", "开采工艺", "我的世界"], "note": "游戏名固定中文"},
+  {"source": "YouTube", "strategy": "keep", "keep": "YouTube", "wrong": ["优兔", "油管"], "note": "视频平台"},
+  {"source": "Google", "strategy": "keep", "keep": "Google", "wrong": ["谷歌"], "note": "公司名"},
+  {"source": "Discord", "strategy": "keep", "keep": "Discord", "wrong": ["Discord游戏聊天"], "note": "聊天软件"}
+]
